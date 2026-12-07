@@ -7,6 +7,37 @@
   min-height: calc(100vh - 200px);
 }
 
+.discord-fab {
+  position: fixed;
+  right: 2rem;
+  bottom: 2rem;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #d9a441;
+  color: #4b2e05;
+  border: 2px solid #b8862e;
+  text-decoration: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  z-index: 1200;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+
+  &:hover {
+    background: #e7b856;
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.45);
+  }
+
+  mat-icon {
+    font-size: 30px;
+    width: 30px;
+    height: 30px;
+  }
+}
+
 .app-cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 400px));
@@ -111,5 +142,18 @@
   .app-cards {
     grid-template-columns: 1fr;
     gap: 1.5rem;
+  }
+
+  .discord-fab {
+    right: 1rem;
+    bottom: 1rem;
+    width: 56px;
+    height: 56px;
+
+    mat-icon {
+      font-size: 28px;
+      width: 28px;
+      height: 28px;
+    }
   }
 }

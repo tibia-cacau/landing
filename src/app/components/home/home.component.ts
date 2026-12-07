@@ -12,12 +12,20 @@ const APP_CARDS: AppCard[] = [
 		buttonText: 'Acessar Loot Split',
 	},
 	{
-		icon: 'assets/images/Proficiency_Type_Element_Pierce_Energy.gif',
-		title: 'Critical vs Elemental Pierce',
+		icon: 'assets/images/wheel/gem-vessel.png',
+		title: 'Wheel of Destiny',
 		description:
-			'Compare o dano entre builds focadas em Critical Hit e Elemental Pierce para otimizar sua hunt',
-		route: '/critical-vs-elemental-pierce',
-		buttonText: 'Acessar Comparador',
+			'Monte e otimize sua Wheel of Destiny por vocação, com gems, Revelation e simulações salvas',
+		route: '/wheel-optimizer',
+		buttonText: 'Acessar Wheel Optimizer',
+	},
+	{
+		icon: 'assets/images/charms/Low_Blow_Icon.gif',
+		title: 'Otimizador de Charms',
+		description:
+			'Descubra qual charm usar em cada monstro com base na sua sessão de hunt e maximize seu dano esperado',
+		route: '/calculators/charms',
+		buttonText: 'Acessar Otimizador',
 	},
 	{
 		icon: 'assets/images/Weekly_Tasks_Banner.png',
@@ -35,6 +43,23 @@ const APP_CARDS: AppCard[] = [
 		route: '/calculators',
 		buttonText: 'Acessar Calculadoras',
 	},
+	{
+		icon: 'assets/images/ascendingFerumbras.gif',
+		title: 'Lista de Bosses',
+		description:
+			'Crie uma lista de inscrição para bosses em grupo. Compartilhe o link e os players se inscrevem nos slots.',
+		route: '/boss-signup',
+		buttonText: 'Acessar Lista de Bosses',
+	},
+	{
+		icon: 'assets/images/Proficiency_Type_Element_Pierce_Energy.gif',
+		title: 'Critical vs Elemental Pierce',
+		description:
+			'Compare o dano entre builds focadas em Critical Hit e Elemental Pierce para otimizar sua hunt',
+		route: '/critical-vs-elemental-pierce',
+		buttonText: 'Acessar Comparador',
+	},
+
 	{
 		icon: 'assets/images/Proficiency_Type_Omega_Dmg.gif',
 		title: 'Alfa vs Omega Strike',
